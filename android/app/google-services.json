@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "325503959130",
+    "project_id": "mobile6-a5e08",
+    "storage_bucket": "mobile6-a5e08.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:325503959130:android:bbe37ce193e2ec5940d863",
+        "android_client_info": {
+          "package_name": "com.example.pertemuan9"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-rOASmhXdHzUiNy6QYFjhfZWy-61te_c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
